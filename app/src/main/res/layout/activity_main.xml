@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="24dp"
+    android:background="#F5F5F5">
+
+    <TextView
+        android:id="@+id/titleTextView"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Moto Quiz – Autor Jakub Jędrusiak"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        android:textColor="#333333"
+        android:gravity="center"
+        android:layout_marginBottom="32dp" />
+
+    <Button
+        android:id="@+id/startQuizButton"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:text="ROZPOCZNIJ QUIZ"
+        android:textSize="18sp"
+        android:backgroundTint="#2196F3"
+        android:textColor="#FFFFFF"
+        android:layout_marginVertical="8dp" />
+
+    <TextView
+        android:id="@+id/questionTextView"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Pytanie"
+        android:textSize="20sp"
+        android:textColor="#444444"
+        android:gravity="center"
+        android:layout_marginVertical="16dp"
+        android:padding="16dp"
+        android:background="#FFFFFF"
+        android:elevation="2dp"
+        android:visibility="gone" />
+
+    <Button
+        android:id="@+id/optionAButton"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:text="Opcja A"
+        android:backgroundTint="#4CAF50"
+        android:textColor="#FFFFFF"
+        android:layout_marginVertical="4dp"
+        android:visibility="gone" />
+
+    <Button
+        android:id="@+id/optionBButton"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:text="Opcja B"
+        android:backgroundTint="#4CAF50"
+        android:textColor="#FFFFFF"
+        android:layout_marginVertical="4dp"
+        android:visibility="gone" />
+
+    <Button
+        android:id="@+id/optionCButton"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:text="Opcja C"
+        android:backgroundTint="#4CAF50"
+        android:textColor="#FFFFFF"
+        android:layout_marginVertical="4dp"
+        android:visibility="gone" />
+
+    <TextView
+        android:id="@+id/resultTextView"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Wynik: 0"
+        android:textSize="18sp"
+        android:textColor="#666666"
+        android:layout_marginTop="24dp" />
+
+    <Button
+        android:id="@+id/resetQuizButton"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="RESETUJ QUIZ"
+        android:backgroundTint="#9E9E9E"
+        android:textColor="#FFFFFF"
+        android:layout_marginTop="16dp" />
+
+</LinearLayout>
