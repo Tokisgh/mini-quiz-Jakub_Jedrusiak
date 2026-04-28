@@ -13,7 +13,7 @@ Aplikacja mobilna "Mini Quiz" to edukacyjna gra typu quiz o tematyce motoryzacyj
 - Nowoczesny wygląd z wykorzystaniem Material Design.
 
 ### Instrukcja uruchomienia
-1. Pobierz kod projektu lub sklonuj repozytorium: `git clone https://github.com/[Twój-Login]/mini-quiz-jedrusiak.git`
+1. Pobierz kod projektu lub sklonuj repozytorium: `git clone https://github.com/Tokisgh/mini-quiz-jedrusiak.git`
 2. Otwórz projekt w środowisku **Android Studio**.
 3. Poczekaj na zakończenie synchronizacji Gradle.
 4. Uruchom aplikację na emulatorze lub fizycznym urządzeniu z systemem Android (API 24+).
